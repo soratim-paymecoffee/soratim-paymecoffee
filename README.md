@@ -11,14 +11,14 @@ I'm a Computer Science student at Western University in Phnom Penh, Cambodia, fo
 - Fourth-year Computer Science student at Western University (Steung Mean Chey campus)
 - Associate Degree in Information Technology, Asia Human Resource Development Institute (2022-2024)
 - Build responsive web and mobile interfaces, with experience in React, TypeScript, Flutter, and Laravel
-- Careful with details and user flows - the mindset needed for QA: reproduce bugs, check edge cases, and confirm fixes
+- Careful with details and user flows: the mindset needed for QA to reproduce bugs, check edge cases, and confirm fixes
 - Approach work with dedication and self-discipline, and stay focused under pressure
 
 ---
 
 ## Featured projects
 
-### UniFind KH - Cambodia University Finder (Lab 1.3.6 project)
+### UniFind KH: Cambodia University Finder (Lab 1.3.6 project)
 
 A bilingual directory for Cambodian universities, degree programs, campus locations, and career guides, with a data analysis README written in the Data Analysis Lifecycle outline.
 
@@ -26,7 +26,7 @@ A bilingual directory for Cambodian universities, degree programs, campus locati
 - **What the data shows:** 14 universities (5 public, 9 private), 13 programs, 5 career guides, tuition estimates in USD
 - **Stack:** Next.js, React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Leaflet, OpenStreetMap, Vercel
 
-### PhsarSrok - Hyperlocal Cambodian Marketplace
+### PhsarSrok: Hyperlocal Cambodian Marketplace
 
 A three-sided marketplace for Phnom Penh neighborhoods: buyers order from verified stalls, sellers manage stock and orders, and the admin ledger tracks GMV, fulfillment mix, and recurring revenue.
 
@@ -35,13 +35,13 @@ A three-sided marketplace for Phnom Penh neighborhoods: buyers order from verifi
 - **Data side:** SQL queries and dashboard metrics for delivered GMV, delivery mix, coupon cost, and stockout exposure
 - **Stack:** React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Vercel
 
-### ReabTouk - Personal Developer Workspace
+### ReabTouk: Personal Developer Workspace
 
 Daily tasks, Markdown notes, and selective project sharing in one focused workspace.
 
 - **Live demo:** [reabtouk.vercel.app](https://reabtouk.vercel.app/)
 
-### LibraryApp - Role-Based Library Management
+### LibraryApp: Role-Based Library Management
 
 A mobile library app connecting students with books, borrowing, and library administration, built with Flutter, Dart, Supabase, and PostgreSQL Row Level Security.
 

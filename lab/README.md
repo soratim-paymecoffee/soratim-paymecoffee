@@ -1,4 +1,4 @@
-# Practice Lab - Portfolio Requirements
+# Practice Lab: Portfolio Requirements
 
 Deliverables for the 1.3.6 Research Portfolio lab and the 1.3.5 README steps.
 
