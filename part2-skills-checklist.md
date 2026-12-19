@@ -1,7 +1,7 @@
 # Part 2: Data Analyst Skills Checklist
 
 **Lab:** 1.3.6 Lab - Research Portfolio Requirements
-**Name:** David-Tim (`soratim-paymecoffee`)
+**Name:** Som Soratim (`soratim-paymecoffee`)
 **Region searched:** Phnom Penh, Cambodia (entry-level / junior data analyst roles)
 
 ---
@@ -41,7 +41,7 @@ Proficiency is a self-assessment. This is a **conservative draft** based on evid
 
 | Skill | Your level | Evidence from projects and study | Next step |
 | --- | --- | --- | --- |
-| SQL | intermediate | PhsarSrok README documents live SQL queries (GMV by stall, basket size, fulfillment mix, coupon cost, stockout risk, recurring revenue); database has views of constraints, triggers, and RPCs | Practise CTEs and window functions on the seeded database |
+| SQL | intermediate | PhsarSrok README documents live SQL queries (GMV by stall, basket size, fulfillment mix, coupon cost, stockout risk, recurring revenue); Library System internship designed the database structure in MySQL; PhsarSrok schema uses constraints, triggers, and RPCs | Practise CTEs and window functions on the seeded database |
 | Microsoft Excel / Google Sheets | basic | Coursework only; not yet used in a project | Build a pivot-table workbook from exported orders; add one chart |
 | Statistics | basic | Uses averages and percentage splits (fulfillment mix, coupon cost ratio) in analysis queries | Run one trend or comparison analysis with a clear hypothesis |
 | Data visualization | basic | PhsarSrok dashboards show metric cards and a fulfillment mix bar; screenshots embedded in README | Build a chart (Recharts or Power BI) for revenue by district and month |
@@ -53,8 +53,15 @@ Proficiency is a self-assessment. This is a **conservative draft** based on evid
 | Skill | Your level | Evidence from projects and study | Next step |
 | --- | --- | --- | --- |
 | Data cleaning | basic | Schema enforces integrity (`numeric(10,2)`, quantity > 0, stock >= 0, enums); seed data is re-runnable without duplicates | Document a cleaning exercise on a messy public CSV |
-| Database and schema basics | intermediate | Designed PhsarSrok tables, relationships, enums, and indexes; wrote RLS policies and triggers | Study query plans for the README queries |
-| Git and GitHub | basic | Commits and pushes project changes; README, badges, and screenshot grid on GitHub | Practise branches and pull requests on a practice repo |
+| Database and schema basics | intermediate | Designed the database structure for the Library System internship (Laravel, MySQL) and PhsarSrok tables, relationships, enums, and indexes; wrote RLS policies and triggers | Study query plans for the README queries |
+| Git and GitHub | basic | Commits and pushes project changes; README, badges, and screenshot grid on GitHub; public library-app-local and practice-lab repos | Practise branches and pull requests on a practice repo |
+
+### Bonus skills outside the core checklist
+
+| Skill | Your level | Evidence |
+| --- | --- | --- |
+| Web development | basic | HTML, CSS, PHP, Laravel; ReabTouk and UniFind KH deployed on Vercel |
+| Mobile development | basic | Flutter and Dart; LibraryApp with Supabase Auth and PostgreSQL RLS |
 
 ### Professional skills
 

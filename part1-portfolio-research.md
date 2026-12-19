@@ -1,7 +1,7 @@
 # Part 1: Research Data Analyst Portfolios
 
 **Lab:** 1.3.6 Lab - Research Portfolio Requirements
-**Name:** David-Tim (`soratim-paymecoffee`)
+**Name:** Som Soratim (`soratim-paymecoffee`)
 
 ---
 
