@@ -12,10 +12,12 @@ Deliverables for the 1.3.6 Research Portfolio lab and the 1.3.5 README steps.
 
 ## Project portfolio
 
-The main project README for the portfolio lives in the PhsarSrok repository:
+The main project README for the lab portfolio is in the UniFind KH repository:
 
-- Live demo: https://phsarsrok.vercel.app
-- Repository: https://github.com/soratim-paymecoffee/PhsarSrok_website
+- Live demo: https://university-finder-kh.vercel.app
+- Repository: https://github.com/soratim-paymecoffee/university-finder
+
+Earlier project: PhsarSrok at https://phsarsrok.vercel.app (private repository https://github.com/soratim-paymecoffee/PhsarSrok_website).
 
 ## Profile README
 
