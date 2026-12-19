@@ -9,7 +9,6 @@ Deliverables for the 1.3.6 Research Portfolio lab and the 1.3.5 README steps.
 | `part1-portfolio-research.md` | Part 1: research on data analyst portfolios, project ideas, chosen style, portfolio checklist |
 | `part2-skills-checklist.md` | Part 2: data analyst job skills and a personal skills checklist |
 | `lab-question-answers.md` | Written answers to the GitHub account questions in Part 3 |
-| `profile/README.md` | Draft profile README to copy into the public repository named `soratim-paymecoffee/soratim-paymecoffee` |
 
 ## Project portfolio
 
@@ -18,8 +17,11 @@ The main project README for the portfolio lives in the PhsarSrok repository:
 - Live demo: https://phsarsrok.vercel.app
 - Repository: https://github.com/soratim-paymecoffee/PhsarSrok_website
 
-## How to publish the profile README
+## Profile README
 
-1. On GitHub, create a new **public** repository named `soratim-paymecoffee`.
-2. Add a `README.md` file and paste the content of `profile/README.md`.
-3. Commit the file. It will now appear on the GitHub profile page.
+The GitHub profile README lives in its own repository, named exactly like the GitHub username so that it renders on https://github.com/soratim-paymecoffee:
+
+- Local path: `../soratim-paymecoffee/README.md` (repository root)
+- Remote: https://github.com/soratim-paymecoffee/soratim-paymecoffee
+
+Create that public repository on GitHub, then push the local repo there.
