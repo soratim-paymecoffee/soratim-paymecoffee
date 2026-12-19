@@ -29,31 +29,32 @@ Sources: Phnom Penh job boards (BongThom, CamHR, Khmer24, LinkedIn) and the lab 
 
 **Scale:** none | basic | intermediate | advanced
 
-Conservative self assessment based on PhsarSrok and coursework. Update each level honestly as skills grow.
+Conservative self assessment based on UniFind KH, PhsarSrok, and coursework. Update each level honestly as skills grow.
 
 | Skill | Level | Evidence | Next step |
 | --- | --- | --- | --- |
-| SQL | basic | PhsarSrok analysis queries; MySQL internship with guidance | Practise SELECT, JOIN, GROUP BY, and simple CTEs |
+| SQL | basic | Analysis queries in the PhsarSrok and UniFind KH READMEs; MySQL internship with guidance | Practise SELECT, JOIN, GROUP BY, and simple CTEs |
 | Excel or Google Sheets | basic | Coursework only | Build a pivot table sheet for QA test cases |
 | Statistics | basic | Averages and percentage splits in PhsarSrok queries | Run one trend analysis with a clear question |
-| Data visualization | basic | Metric cards and charts in PhsarSrok dashboards | Build one chart with Recharts or Power BI |
+| Data visualization | basic | Home counters, directory filters, and campus map in UniFind KH; metric cards in PhsarSrok dashboards | Build one chart with Recharts or Power BI |
 | Power BI or Tableau | none | Not used yet | Optional dashboard tutorial if a role asks |
 | Python or pandas | none | Not used yet | Low priority for frontend and QA |
-| Data cleaning | basic | Integrity checks on PhsarSrok seed data | Prepare test data with known edge cases |
-| Database basics | basic | Tables, relationships, and RLS in PhsarSrok; Library System database with guidance | Read schemas well enough to test forms and permissions |
-| Git and GitHub | basic | Commits, pushes, project README, profile repository | Practise branches and pull requests |
-| Communication | basic | PhsarSrok README with a short scenario and key results | Prepare a short walkthrough of PhsarSrok |
-| Critical thinking | basic | Defined six business questions before schema design | Add a "what decision changes" note to each analysis |
-| Problem framing | basic | Turned marketplace needs into data requirements | Write a one page problem statement for the next project |
-| Frontend development (main interest) | basic | React, TypeScript, Tailwind; ReabTouk, UniFind KH, and PhsarSrok live on Vercel | Add responsive screenshots to project READMEs |
+| Data cleaning | basic | Integrity checks on PhsarSrok seed data; validation constraints in the UniFind KH schema | Prepare test data with known edge cases |
+| Database basics | basic | Tables, relationships, and RLS in PhsarSrok and UniFind KH; Library System database with guidance | Read schemas well enough to test forms and permissions |
+| Git and GitHub | basic | Commits, pushes, project READMEs, profile repository, live demo screenshots | Practise branches and pull requests |
+| Communication | basic | UniFind KH and PhsarSrok READMEs with a short scenario and key results | Prepare a short walkthrough of the UniFind KH results |
+| Critical thinking | basic | Defined six business questions for UniFind KH and PhsarSrok before schema design | Add a "what decision changes" note to each analysis |
+| Problem framing | basic | Turned student and marketplace needs into data requirements | Write a one page problem statement for the next project |
+| Frontend development (main interest) | basic | React, Next.js, TypeScript, Tailwind; ReabTouk, UniFind KH, and PhsarSrok live on Vercel | Add responsive screenshots to project READMEs |
 | Mobile development | basic | Flutter and Dart; LibraryApp with Supabase | Revisit when a mobile project comes up |
-| QA testing (main interest) | basic | Checked buyer, seller, and admin flows; 21 Vitest suites in PhsarSrok | Write test cases, bug reports, and accessibility notes |
+| QA testing (main interest) | basic | Checked UniFind KH directory, detail, map, and guide flows; buyer, seller, and admin flows in PhsarSrok; 21 Vitest suites | Write test cases, bug reports, and accessibility notes |
 
 ## Update log
 
 | Date | Update | Evidence |
 | --- | --- | --- |
 | 2026-12-19 | First draft | Conservative self assessment from PhsarSrok |
+| 2026-12-19 | Featured project switched to UniFind KH; evidence updated | UniFind KH README, 5 live screenshots, live demo |
 
 ## Reminder
 
