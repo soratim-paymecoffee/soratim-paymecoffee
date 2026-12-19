@@ -1,27 +1,79 @@
-# Practice Lab - Portfolio Requirements
+# Hi, I'm Som Soratim
 
-Deliverables for the 1.3.6 Research Portfolio lab and the 1.3.5 README steps.
+I'm a Computer Science student at Western University in Phnom Penh, Cambodia, focused on **frontend development and software quality assurance (QA)**. I like building clean, usable interfaces and checking that they work correctly, while keeping a working knowledge of SQL and data so I can verify features with real data.
 
-## Contents
+[![GitHub](https://img.shields.io/badge/GitHub-soratim--paymecoffee-181717?logo=github&logoColor=white)](https://github.com/soratim-paymecoffee)
 
-| File | What it is |
-| --- | --- |
-| `part1-portfolio-research.md` | Part 1: research on data analyst portfolios, project ideas, chosen style, portfolio checklist |
-| `part2-skills-checklist.md` | Part 2: data analyst job skills and a personal skills checklist |
-| `lab-question-answers.md` | Written answers to the GitHub account questions in Part 3 |
+---
 
-## Project portfolio
+## About me
 
-The main project README for the portfolio lives in the PhsarSrok repository:
+- Fourth-year Computer Science student at Western University (Steung Mean Chey campus)
+- Associate Degree in Information Technology, Asia Human Resource Development Institute (2022-2024)
+- Build responsive web and mobile interfaces, with experience in React, TypeScript, Flutter, and Laravel
+- Careful with details and user flows - the mindset needed for QA: reproduce bugs, check edge cases, and confirm fixes
+- Approach work with dedication and self-discipline, and stay focused under pressure
 
-- Live demo: https://phsarsrok.vercel.app
-- Repository: https://github.com/soratim-paymecoffee/PhsarSrok_website
+---
 
-## Profile README
+## Featured projects
 
-The GitHub profile README lives in its own repository, named exactly like the GitHub username so that it renders on https://github.com/soratim-paymecoffee:
+### PhsarSrok - Hyperlocal Cambodian Marketplace
 
-- Local path: `../soratim-paymecoffee/README.md` (repository root)
-- Remote: https://github.com/soratim-paymecoffee/soratim-paymecoffee
+A three-sided marketplace for Phnom Penh neighborhoods: buyers order from verified stalls, sellers manage stock and orders, and the admin ledger tracks GMV, fulfillment mix, and recurring revenue.
 
-Create that public repository on GitHub, then push the local repo there.
+- **Live demo:** [phsarsrok.vercel.app](https://phsarsrok.vercel.app)
+- **My focus:** React and TypeScript buyer interface, seller and admin screens, responsive layout, bilingual Khmer and English UI
+- **Data side:** SQL queries and dashboard metrics for delivered GMV, delivery mix, coupon cost, and stockout exposure
+- **Stack:** React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Vercel
+
+### ReabTouk - Personal Developer Workspace
+
+Daily tasks, Markdown notes, and selective project sharing in one focused workspace.
+
+- **Live demo:** [reabtouk.vercel.app](https://reabtouk.vercel.app/)
+
+### UniFind KH - University Directory
+
+A bilingual directory helping students explore Cambodian universities, degree programs, and campus locations.
+
+- **Live demo:** [university-finder-kh.vercel.app](https://university-finder-kh.vercel.app/)
+
+### LibraryApp - Role-Based Library Management
+
+A mobile library app connecting students with books, borrowing, and library administration, built with Flutter, Dart, Supabase, and PostgreSQL Row Level Security.
+
+- **Source:** [github.com/soratim-paymecoffee/library-app-local](https://github.com/soratim-paymecoffee/library-app-local)
+
+---
+
+## Skills
+
+[![React](https://img.shields.io/badge/React-18.3-61DAFB?logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4.0-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Vite](https://img.shields.io/badge/Vite-5.4-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Flutter](https://img.shields.io/badge/Flutter-Dart-02569B?logo=flutter&logoColor=white)](https://flutter.dev/)
+[![HTML5](https://img.shields.io/badge/HTML5-CSS3-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web)
+[![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)](https://git-scm.com/)
+
+**Frontend:** React, TypeScript, Tailwind CSS, Vite, HTML, CSS, responsive layouts, bilingual UI
+**Mobile:** Flutter, Dart
+**QA mindset:** edge-case checks, form and validation testing, empty and error states, step-by-step bug reproduction
+**Supporting:** SQL queries, PostgreSQL and Supabase basics, dashboard metrics
+
+---
+
+## Currently
+
+- Building frontend projects and improving React and TypeScript skills
+- Learning QA fundamentals: writing test cases, reporting bugs clearly, checking edge cases and regressions
+- Practising automated testing with Vitest and end-to-end checks
+- Exploring data visualization (Power BI, Recharts) as a supporting skill
+- Looking for an internship or junior role in **frontend development or software QA** in Phnom Penh
+
+---
+
+## Contact
+
+- GitHub: [@soratim-paymecoffee](https://github.com/soratim-paymecoffee)
