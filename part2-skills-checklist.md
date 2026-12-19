@@ -2,7 +2,9 @@
 
 **Lab:** 1.3.6 Lab - Research Portfolio Requirements
 **Name:** Som Soratim (`soratim-paymecoffee`)
-**Region searched:** Phnom Penh, Cambodia (entry-level / junior data analyst roles)
+**Region searched:** Phnom Penh, Cambodia (entry-level / junior roles)
+
+> **Career direction note:** My main interest is **frontend development and software QA** rather than backend or pure data work. This checklist still follows the lab requirement to research data analyst skills, because the lab asks for it and because the analytical habits (asking questions, checking data quality, explaining findings) transfer directly to QA (test design, bug evidence) and frontend (dashboards, UI states). The ratings below are a conservative self-assessment and should be updated honestly over time.
 
 ---
 
@@ -41,27 +43,28 @@ Proficiency is a self-assessment. This is a **conservative draft** based on evid
 
 | Skill | Your level | Evidence from projects and study | Next step |
 | --- | --- | --- | --- |
-| SQL | intermediate | PhsarSrok README documents live SQL queries (GMV by stall, basket size, fulfillment mix, coupon cost, stockout risk, recurring revenue); Library System internship designed the database structure in MySQL; PhsarSrok schema uses constraints, triggers, and RPCs | Practise CTEs and window functions on the seeded database |
-| Microsoft Excel / Google Sheets | basic | Coursework only; not yet used in a project | Build a pivot-table workbook from exported orders; add one chart |
+| SQL | basic | PhsarSrok README documents SQL queries (GMV by stall, basket size, fulfillment mix, coupon cost, stockout risk, recurring revenue); Library System internship used MySQL with guidance | Practise SELECT, JOIN, GROUP BY, and simple CTEs daily; use SQL mainly to verify test data and UI counts |
+| Microsoft Excel / Google Sheets | basic | Coursework only; useful for test-case sheets and small reports | Build a pivot-table sheet for QA test cases; add one chart |
 | Statistics | basic | Uses averages and percentage splits (fulfillment mix, coupon cost ratio) in analysis queries | Run one trend or comparison analysis with a clear hypothesis |
-| Data visualization | basic | PhsarSrok dashboards show metric cards and a fulfillment mix bar; screenshots embedded in README | Build a chart (Recharts or Power BI) for revenue by district and month |
-| Power BI / Tableau | none | Not used yet | Take one short dashboard tutorial and publish a draft to Tableau Public |
-| Python / pandas | none | Not used yet | Complete introductory notebook that loads the PhsarSrok schema or a CSV export |
+| Data visualization | basic | PhsarSrok dashboards show metric cards and a fulfillment mix bar; screenshots embedded in README | Build a chart (Recharts or Power BI) for a frontend dashboard screen |
+| Power BI / Tableau | none | Not used yet | Optional: one short dashboard tutorial if a role asks for it |
+| Python / pandas | none | Not used yet | Low priority for frontend and QA; revisit only if a target role requires it |
 
 ### Data work
 
 | Skill | Your level | Evidence from projects and study | Next step |
 | --- | --- | --- | --- |
-| Data cleaning | basic | Schema enforces integrity (`numeric(10,2)`, quantity > 0, stock >= 0, enums); seed data is re-runnable without duplicates | Document a cleaning exercise on a messy public CSV |
-| Database and schema basics | intermediate | Designed the database structure for the Library System internship (Laravel, MySQL) and PhsarSrok tables, relationships, enums, and indexes; wrote RLS policies and triggers | Study query plans for the README queries |
+| Data cleaning | basic | Schema enforces integrity (`numeric(10,2)`, quantity > 0, stock >= 0, enums); test data must be checked for duplicates and bad states | Practise writing test data sets with known edge cases (empty, out of stock, expired coupon) |
+| Database and schema basics | basic | Used tables, relationships, enums, and RLS on PhsarSrok; designed the Library System database in MySQL with guidance during the internship | Learn to read schema and constraints well enough to test forms and permissions |
 | Git and GitHub | basic | Commits and pushes project changes; README, badges, and screenshot grid on GitHub; public library-app-local and practice-lab repos | Practise branches and pull requests on a practice repo |
 
 ### Bonus skills outside the core checklist
 
 | Skill | Your level | Evidence |
 | --- | --- | --- |
-| Web development | basic | HTML, CSS, PHP, Laravel; ReabTouk and UniFind KH deployed on Vercel |
+| Frontend development (primary interest) | basic | React, TypeScript, Tailwind CSS, Vite, HTML, CSS; ReabTouk, UniFind KH, and PhsarSrok deployed on Vercel; responsive bilingual UI |
 | Mobile development | basic | Flutter and Dart; LibraryApp with Supabase Auth and PostgreSQL RLS |
+| QA testing (primary interest) | basic | Verified buyer, seller, and admin flows on PhsarSrok; empty, error, and validation states; project includes 21 Vitest test suites | Next: write test-case tables, bug reports with steps to reproduce, and accessibility checks |
 
 ### Professional skills
 

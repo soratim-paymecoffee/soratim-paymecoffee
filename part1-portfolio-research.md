@@ -53,19 +53,27 @@ Common pattern: each project starts from a question, uses a real dataset, and en
 
 ## Step 3: Chosen portfolio style
 
-**Choice:** a GitHub-first portfolio with visual summaries.
+**Choice:** a GitHub-first portfolio with visual summaries, aimed at **frontend development and software QA** roles, while still keeping the Data Analysis Lifecycle layout required by this course.
 
 - Each project lives in its own GitHub repository with a structured README using the **Data Analysis Lifecycle** outline (title, demo link, business understanding, data understanding, screenshots of results, technologies, setup, approach, status, credits).
-- Each README opens with a hero screenshot and a compact table of key results, followed by screenshots of the dashboards so an employer sees the outcome in seconds.
+- Each README opens with a hero screenshot and a compact table of key results, followed by screenshots of the interface and dashboards so an employer sees the outcome in seconds.
 - The profile README acts as the landing page, featuring the best project first.
-- As skills grow, add a Tableau Public or Power BI dashboard link next to the README results.
+- For frontend and QA roles, I add a short "What I built and tested" section to project READMEs: screens tested, edge cases checked, and any bugs found and fixed.
+- As skills grow, add a Tableau Public or Power BI dashboard link next to the README results as a supporting data skill.
 
 **Why this style fits me and the role:**
 
-- It shows real working proof: live demo link, screenshots, and runnable SQL queries.
+- It shows real working proof: live demo link, screenshots, and clear setup steps that a reviewer can run.
 - It is easy to scan: key points, short sections, and results up front.
-- It uses my strengths as an IT student (Git, GitHub, web fundamentals) without needing to pay for or maintain a separate website.
-- It matches what entry-level employers check first: can this person organise data, ask a business question, and communicate the answer clearly?
+- It uses my strengths as an IT student (Git, GitHub, frontend fundamentals) without needing to pay for or maintain a separate website.
+- Frontend and QA employers look for working interfaces, attention to detail, and clear communication - screenshots, test notes, and step-by-step bug reports show exactly that.
+- The data analysis sections stay in place because they are required by the lab and show that I can verify features with real data.
+
+### Extra project ideas for frontend and QA practice
+
+- **PhsarSrok QA test pack:** a test-case spreadsheet covering buyer, seller, and admin flows; screenshots for each pass/fail; bug reports with steps to reproduce; edge cases such as empty cart, invalid coupon, and out-of-stock items.
+- **Accessibility and responsive audit:** check PhsarSrok and UniFind KH on mobile and desktop widths, keyboard navigation, contrast, and Khmer text rendering, then write a short findings report.
+- **UniFind KH UI polish:** improve search filters and mobile layout, with before and after screenshots documented in the README.
 
 ---
 
@@ -90,10 +98,24 @@ Update this checklist as course activities are completed.
 
 ### Analysis skills evidence
 
-- [ ] SQL queries documented in a project README
+- [x] SQL queries documented in a project README (PhsarSrok)
 - [ ] Spreadsheet analysis (pivot tables, formulas) demonstrated in a file or screenshot
 - [ ] One statistics-based analysis (trend, comparison, or correlation)
 - [ ] Data cleaning steps written down for every project (source, issues found, fixes)
+
+### Frontend skills evidence
+
+- [ ] Two or more live deployed frontend projects linked on the profile README
+- [ ] Responsive layout screenshots (mobile and desktop) in at least one project
+- [ ] Component or state handling note (loading, empty, error states) in a project README
+- [ ] Before and after screenshots for a UI improvement
+
+### QA skills evidence
+
+- [ ] Sample test-case table for one project (flow, steps, expected, actual, status)
+- [ ] Two or more well-written bug reports (title, steps to reproduce, expected vs actual, evidence)
+- [ ] Accessibility check notes (keyboard navigation, contrast, alt text)
+- [ ] Automated tests run and documented (for example Vitest in PhsarSrok)
 
 ### Presentation
 

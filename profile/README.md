@@ -1,6 +1,6 @@
 # Hi, I'm Som Soratim
 
-I'm a Computer Science student at Western University in Phnom Penh, Cambodia, exploring web, mobile, and data development. I like building practical tools and turning their data into clear answers - dashboards, SQL queries, and short reports.
+I'm a Computer Science student at Western University in Phnom Penh, Cambodia, focused on **frontend development and software quality assurance (QA)**. I like building clean, usable interfaces and checking that they work correctly, while keeping a working knowledge of SQL and data so I can verify features with real data.
 
 [![GitHub](https://img.shields.io/badge/GitHub-soratim--paymecoffee-181717?logo=github&logoColor=white)](https://github.com/soratim-paymecoffee)
 
@@ -10,7 +10,8 @@ I'm a Computer Science student at Western University in Phnom Penh, Cambodia, ex
 
 - Fourth-year Computer Science student at Western University (Steung Mean Chey campus)
 - Associate Degree in Information Technology, Asia Human Resource Development Institute (2022-2024)
-- Built a library management system during an internship at Phnom Penh Bible School using Laravel and MySQL
+- Build responsive web and mobile interfaces, with experience in React, TypeScript, Flutter, and Laravel
+- Careful with details and user flows - the mindset needed for QA: reproduce bugs, check edge cases, and confirm fixes
 - Approach work with dedication and self-discipline, and stay focused under pressure
 
 ---
@@ -22,7 +23,8 @@ I'm a Computer Science student at Western University in Phnom Penh, Cambodia, ex
 A three-sided marketplace for Phnom Penh neighborhoods: buyers order from verified stalls, sellers manage stock and orders, and the admin ledger tracks GMV, fulfillment mix, and recurring revenue.
 
 - **Live demo:** [phsarsrok.vercel.app](https://phsarsrok.vercel.app)
-- **What the data shows:** delivered GMV, delivery versus pickup mix, coupon cost, stockout exposure, and MRR/ARR
+- **My focus:** React and TypeScript buyer interface, seller and admin screens, responsive layout, bilingual Khmer and English UI
+- **Data side:** SQL queries and dashboard metrics for delivered GMV, delivery mix, coupon cost, and stockout exposure
 - **Stack:** React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Vercel
 
 ### ReabTouk - Personal Developer Workspace
@@ -49,22 +51,26 @@ A mobile library app connecting students with books, borrowing, and library admi
 
 [![React](https://img.shields.io/badge/React-18.3-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4.0-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Vite](https://img.shields.io/badge/Vite-5.4-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Flutter](https://img.shields.io/badge/Flutter-Dart-02569B?logo=flutter&logoColor=white)](https://flutter.dev/)
-[![Laravel](https://img.shields.io/badge/Laravel-PHP-FF2D20?logo=laravel&logoColor=white)](https://laravel.com/)
-[![Supabase](https://img.shields.io/badge/Supabase-2.45-3ECF8E?logo=supabase&logoColor=white)](https://supabase.com/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![HTML5](https://img.shields.io/badge/HTML5-CSS3-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web)
+[![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)](https://git-scm.com/)
 
-**Working with:** Web development (HTML, CSS, JavaScript, PHP, Laravel), mobile development (Flutter, Dart), databases (Supabase, PostgreSQL, MySQL), SQL analysis queries, dashboard metrics
+**Frontend:** React, TypeScript, Tailwind CSS, Vite, HTML, CSS, responsive layouts, bilingual UI
+**Mobile:** Flutter, Dart
+**QA mindset:** edge-case checks, form and validation testing, empty and error states, step-by-step bug reproduction
+**Supporting:** SQL queries, PostgreSQL and Supabase basics, dashboard metrics
 
 ---
 
 ## Currently
 
-- Studying data analytics and building portfolio projects with the Data Analysis Lifecycle
-- Practising SQL analysis queries on the PhsarSrok database
-- Learning data visualization with Power BI and Recharts
-- Looking to grow into a junior data analyst or developer role in Phnom Penh
+- Building frontend projects and improving React and TypeScript skills
+- Learning QA fundamentals: writing test cases, reporting bugs clearly, checking edge cases and regressions
+- Practising automated testing with Vitest and end-to-end checks
+- Exploring data visualization (Power BI, Recharts) as a supporting skill
+- Looking for an internship or junior role in **frontend development or software QA** in Phnom Penh
 
 ---
 
