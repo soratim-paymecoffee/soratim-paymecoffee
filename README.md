@@ -18,12 +18,12 @@ I'm a Computer Science student at Western University in Phnom Penh, Cambodia, fo
 
 ## Featured projects
 
-### UniFind KH: Cambodia University Finder (Lab 1.3.6 project)
+### UniFind KH: Cambodia University Finder
 
-A bilingual directory for Cambodian universities, degree programs, campus locations, and career guides, with a data analysis README written in the Data Analysis Lifecycle outline.
+A bilingual directory for Cambodian universities, degree programs, campus locations, and career guides, with clear data on school types, fields of study, programs, and tuition.
 
 - **Live demo:** [university-finder-kh.vercel.app](https://university-finder-kh.vercel.app/)
-- **What the data shows:** 14 universities (5 public, 9 private), 13 programs, 5 career guides, tuition estimates in USD
+- **Highlights:** 14 universities (5 public, 9 private), 13 degree programs, 5 career guides, tuition estimates in USD
 - **Stack:** Next.js, React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Leaflet, OpenStreetMap, Vercel
 
 ### PhsarSrok: Hyperlocal Cambodian Marketplace
